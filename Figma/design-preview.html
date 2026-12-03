@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Figma — Unghii Frumoase și Sănătoase</title>
+  <style>
+    :root { --plum:#34101f; --rose:#c2185b; --pink:#e94f8a; --cream:#fff9f6; --line:#f1d8e2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 48px 28px 64px; background: var(--cream); color: #33262c; font-family: "Segoe UI", Arial, sans-serif; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    header { margin-bottom: 36px; }
+    .kicker { display:block; font-size: 11px; font-weight: 800; letter-spacing: 2.6px; text-transform: uppercase; color: var(--rose); margin-bottom: 10px; }
+    h1 { font-family: Georgia, serif; font-size: clamp(1.9rem, 4vw, 2.9rem); color: var(--plum); margin: 0 0 10px; line-height: 1.15; }
+    header p { max-width: 70ch; color: #7b6870; margin: 0; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
+    .card { background:#fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 12px 30px rgba(52,16,31,.07); }
+    .card img { display:block; width:100%; height:auto; border-bottom: 1px solid var(--line); }
+    .card .cap { display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding: 16px 20px; }
+    .card .cap strong { font-family: Georgia, serif; font-size: 18px; color: var(--plum); }
+    .card .cap span { font-size: 12px; color: #7b6870; }
+    .card .cap a { margin-left:auto; font-size: 12px; font-weight: 700; color: var(--rose); text-decoration: none; white-space: nowrap; }
+    .card .cap a:hover { text-decoration: underline; }
+    .wide { grid-column: 1 / -1; }
+    .wide img { max-height: 560px; object-fit: cover; object-position: top; }
+    footer { margin-top: 34px; font-size: 12.5px; color: #7b6870; display:flex; flex-wrap:wrap; gap: 18px; justify-content:space-between; }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .wide { grid-column: auto; } body { padding: 28px 16px 48px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="kicker">Proiect școlar · Design Figma</span>
+      <h1>Unghii Frumoase și Sănătoase</h1>
+      <p>Cinci pagini conectate, un logo original și un sistem vizual simplu: prune, trandafir și crem. Capturile de mai jos corespund cadrelor din Figma (1440 px lățime).</p>
+    </header>
+
+    <div class="grid">
+      <article class="card wide">
+        <img src="00-coperta.jpg" alt="Coperta proiectului: logo, paletă de culori și tipografie" loading="lazy">
+        <div class="cap">
+          <strong>00 · Copertă</strong>
+          <span>1440 × 900 px</span>
+          <a href="00-coperta.svg" target="_blank" rel="noopener">Deschide SVG</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="01-acasa.jpg" alt="Design pagina 01 — Îngrijire" loading="lazy">
+        <div class="cap"><strong>01 · Îngrijire</strong><span>Acasă</span><a href="01-acasa.svg" target="_blank" rel="noopener">SVG</a></div>
+      </article>
+
+      <article class="card">
+        <img src="02-manichiura.jpg" alt="Design pagina 02 — Manichiură" loading="lazy">
+        <div class="cap"><strong>02 · Manichiură</strong><span>7 pași</span><a href="02-manichiura.svg" target="_blank" rel="noopener">SVG</a></div>
+      </article>
+
+      <article class="card">
+        <img src="03-boli.jpg" alt="Design pagina 03 — Boli" loading="lazy">
+        <div class="cap"><strong>03 · Boli</strong><span>Semne</span><a href="03-boli.svg" target="_blank" rel="noopener">SVG</a></div>
+      </article>
+
+      <article class="card">
+        <img src="04-tratamente.jpg" alt="Design pagina 04 — Tratamente" loading="lazy">
+        <div class="cap"><strong>04 · Tratamente</strong><span>Durate</span><a href="04-tratamente.svg" target="_blank" rel="noopener">SVG</a></div>
+      </article>
+
+      <article class="card wide">
+        <img src="05-preventie.jpg" alt="Design pagina 05 — Prevenție" loading="lazy">
+        <div class="cap"><strong>05 · Prevenție</strong><span>Rutina de îngrijire</span><a href="05-preventie.svg" target="_blank" rel="noopener">Deschide SVG</a></div>
+      </article>
+    </div>
+
+    <footer>
+      <span>Logo: <a href="logo-principal.svg" target="_blank" rel="noopener">logo-principal.svg</a> · <a href="logo-icon.svg" target="_blank" rel="noopener">logo-icon.svg</a></span>
+      <span>Fișierele SVG se pot importa direct în Figma (drag &amp; drop).</span>
+    </footer>
+  </div>
+</body>
+</html>

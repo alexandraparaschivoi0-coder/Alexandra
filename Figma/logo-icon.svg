@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="lgTitle lgDesc">
+  <title id="lgTitle">Logo Unghii Frumoase și Sănătoase</title>
+  <desc id="lgDesc">Unghie stilizată albă pe fundal rotunjit roz-prune, cu o stea strălucitoare.</desc>
+  <defs>
+    <linearGradient id="lgBg" x1="6" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e94f8a"/>
+      <stop offset="0.55" stop-color="#c2185b"/>
+      <stop offset="1" stop-color="#7c0f3e"/>
+    </linearGradient>
+    <linearGradient id="lgNail" x1="22" y1="14" x2="42" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffe4ee"/>
+    </linearGradient>
+    <linearGradient id="lgLine" x1="22" y1="40" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e94f8a"/>
+      <stop offset="1" stop-color="#9c1450"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#lgBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="none" stroke="#ffffff" stroke-opacity="0.18"/>
+
+  <!-- unghia -->
+  <path d="M32 12.5c7.2 7.6 14.5 17 14.5 26.2C46.5 47.6 40.1 53.5 32 53.5S17.5 47.6 17.5 38.7C17.5 29.5 24.8 20.1 32 12.5Z" fill="url(#lgNail)"/>
+  <!-- cuticula -->
+  <path d="M23.4 38.6c2.6 4.3 5.5 6.2 8.6 6.2s6-1.9 8.6-6.2" fill="none" stroke="url(#lgLine)" stroke-width="2.1" stroke-linecap="round" opacity="0.75"/>
+  <!-- lumina -->
+  <path d="M27.4 24.4c-2.6 3.7-4.2 7.2-4.6 10.3" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+  <ellipse cx="23.9" cy="31.8" rx="1.6" ry="3.2" fill="#ffffff" opacity="0.55" transform="rotate(-32 23.9 31.8)"/>
+
+  <!-- stea -->
+  <path d="M50.5 9.5l1.55 4.45L56.5 15.5l-4.45 1.55L50.5 21.5l-1.55-4.45L44.5 15.5l4.45-1.55Z" fill="#ffffff"/>
+  <circle cx="47.2" cy="22.6" r="1.15" fill="#ffffff" opacity="0.8"/>
+</svg>

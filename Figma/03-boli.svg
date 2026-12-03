@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1350" viewBox="0 0 1440 1350">
+<defs>
+<linearGradient id="roseGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9c1450"/><stop offset="1" stop-color="#e94f8a"/></linearGradient>
+<linearGradient id="blushGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4f8"/><stop offset="1" stop-color="#fdf3f7"/></linearGradient>
+<linearGradient id="photoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7c9dc"/><stop offset="0.55" stop-color="#f3b6cf"/><stop offset="1" stop-color="#e9a0be"/></linearGradient>
+</defs>
+<rect width="1440" height="1350" fill="#fff9f6"/>
+<rect width="1440" height="6" fill="url(#roseGrad)"/>
+<line x1="0" y1="104" x2="1440" y2="104" stroke="#f1d8e2"/>
+<text x='96' y='34' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='3'>03</text>
+<text x='96' y='50' font-family='Segoe UI' font-size='9' font-weight='normal' fill='#a08b95' text-anchor='start' letter-spacing='2.2'>PAGINA 03 · BOLI</text>
+<rect x="96" y="56" width="44" height="44" rx="12" fill="url(#roseGrad)"/>
+<path d="M118 64c6 6.2 11 12.6 11 18.8 0 6.4-4.9 10.8-11 10.8s-11-4.4-11-10.8c0-6.2 5-12.6 11-18.8Z" fill="#fff"/>
+<path d="M110 84c2 2.9 4 4.2 6.2 4.2s4.2-1.3 6.2-4.2" fill="none" stroke="#c2185b" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+<path d="M131 58l1.1 3.2 3.2 1.1-3.2 1.1-1.1 3.2-1.1-3.2-3.2-1.1 3.2-1.1Z" fill="#fff"/>
+<text x='152' y='82' font-family='Georgia' font-size='26' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Unghii</text>
+<text x='153' y='98' font-family='Segoe UI' font-size='8' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.1'>FRUMOASE &amp; SĂNĂTOASE</text>
+<text x='826' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Îngrijire</text>
+<text x='942' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Manichiură</text>
+<rect x='1004' y='62' width='108' height='34' rx='17' fill='#c2185b'/><text x='1058' y='84' font-family='Segoe UI' font-size='12.5' font-weight='bold' fill='#fff' text-anchor='middle' letter-spacing='0'>Boli</text>
+<text x='1174' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Tratamente</text>
+<text x='1290' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Prevenție</text>
+<rect x="0" y="105" width="1440" height="240" fill="url(#blushGrad)"/>
+<circle cx="1330" cy="150" r="120" fill="none" stroke="#e9a9c4" stroke-dasharray="4 6"/>
+<text x='96' y='152' font-family='Segoe UI' font-size='10' font-weight='normal' fill='#a08b95' text-anchor='start' letter-spacing='1.6'>ACASĂ   /   CAPITOLUL 03</text>
+<text x='96' y='190' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.6'>CAPITOLUL 03</text>
+<text x='96' y='246' font-family='Georgia' font-size='40' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Ce probleme pot apărea la unghii</text>
+<text x='96' y='288' font-family='Segoe UI' font-size='14' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Unghia schimbată nu este doar o problemă estetică. Culoarea și forma</text>
+<text x='96' y='310' font-family='Segoe UI' font-size='14' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>pot spune lucruri importante despre sănătate.</text>
+<rect x="96" y="372" width="1248" height="52" rx="12" fill="#fff5e6"/>
+<rect x="96" y="372" width="5" height="52" fill="#e09a37"/>
+<text x='120' y='396' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#a86516' text-anchor='start' letter-spacing='1.6'>ATENȚIE</text>
+<text x='120' y='414' font-family='Segoe UI' font-size='11.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>Informațiile au rol educativ. Doar medicul dermatolog poate pune un diagnostic corect.</text>
+<text x='96' y='476' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.2'>CELE MAI FRECVENTE</text>
+<text x='96' y='508' font-family='Georgia' font-size='24' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Cinci probleme pe care le poți recunoaște</text>
+<rect x="96" y="520" width="608" height="148" rx="18" fill="#fff" stroke="#f1d8e2"/>
+<circle cx="136" cy="564" r="20" fill="#fdeaf2"/>
+<text x='136' y='570' font-family='Georgia' font-size='15' font-weight='bold' fill='#9c1450' text-anchor='middle' letter-spacing='0'>01</text>
+<text x='120' y='616' font-family='Georgia' font-size='19' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Onicomicoză</text>
+<text x='120' y='644' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Unghie galbenă, îngroșată, sfărâmicioasă.</text>
+<text x='120' y='664' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Contagioasă · consult dermatolog.</text>
+<rect x="736" y="520" width="608" height="148" rx="18" fill="#fff" stroke="#f1d8e2"/>
+<circle cx="776" cy="564" r="20" fill="#fdeaf2"/>
+<text x='776' y='570' font-family='Georgia' font-size='15' font-weight='bold' fill='#9c1450' text-anchor='middle' letter-spacing='0'>02</text>
+<text x='760' y='616' font-family='Georgia' font-size='19' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Psoriazis unghial</text>
+<text x='760' y='644' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Gropițe fine, pete galbene, desprindere.</text>
+<text x='760' y='664' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Nu se transmite · tratament medical.</text>
+<rect x="96" y="688" width="608" height="148" rx="18" fill="#fff" stroke="#f1d8e2"/>
+<circle cx="136" cy="732" r="20" fill="#fdeaf2"/>
+<text x='136' y='738' font-family='Georgia' font-size='15' font-weight='bold' fill='#9c1450' text-anchor='middle' letter-spacing='0'>03</text>
+<text x='120' y='784' font-family='Georgia' font-size='19' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Paronichie</text>
+<text x='120' y='812' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Roșeață, umflare, durere, puroi.</text>
+<text x='120' y='832' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Infecție · nu se stoarce acasă.</text>
+<rect x="736" y="688" width="608" height="148" rx="18" fill="#fff" stroke="#f1d8e2"/>
+<circle cx="776" cy="732" r="20" fill="#fdeaf2"/>
+<text x='776' y='738' font-family='Georgia' font-size='15' font-weight='bold' fill='#9c1450' text-anchor='middle' letter-spacing='0'>04</text>
+<text x='760' y='784' font-family='Georgia' font-size='19' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Onicoliză</text>
+<text x='760' y='812' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Unghia se desprinde de patul unghial.</text>
+<text x='760' y='832' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Cauze multiple · consult recomandat.</text>
+<rect x="96" y="856" width="608" height="148" rx="18" fill="#fff" stroke="#f1d8e2"/>
+<circle cx="136" cy="900" r="20" fill="#fdeaf2"/>
+<text x='136' y='906' font-family='Georgia' font-size='15' font-weight='bold' fill='#9c1450' text-anchor='middle' letter-spacing='0'>05</text>
+<text x='120' y='952' font-family='Georgia' font-size='19' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Unghii fragile</text>
+<text x='120' y='980' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Rupturi, exfoliere, vârfuri deteriorate.</text>
+<text x='120' y='1000' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Hidratare, protecție, alimentație.</text>
+<rect x="736" y="856" width="608" height="148" rx="18" fill="#fff" stroke="#f1d8e2"/>
+<circle cx="776" cy="900" r="20" fill="#fdeaf2"/>
+<text x='776' y='906' font-family='Georgia' font-size='15' font-weight='bold' fill='#9c1450' text-anchor='middle' letter-spacing='0'>06</text>
+<text x='760' y='952' font-family='Georgia' font-size='19' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Unghie încarnată</text>
+<text x='760' y='980' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Colțul unghiei crește în piele.</text>
+<text x='760' y='1000' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Durere la mers · consult medical.</text>
+<text x='96' y='1026' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.2'>COMPARAȚIE RAPIDĂ</text>
+<text x='96' y='1056' font-family='Georgia' font-size='22' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Semnele principale, pe scurt</text>
+<rect x='96' y='1078' width='1248' height='98' rx='16' fill='#fff' stroke='#f1d8e2'/><text x='118' y='1102' font-family='Segoe UI' font-size='9.5' font-weight='bold' fill='#a08b95' text-anchor='start' letter-spacing='1.8'>TABEL · SEMNE ȘI TRANSMITERE</text><rect x='96' y='1112' width='1248' height='32' fill='#fdeaf2'/><text x='118' y='1133' font-family='Segoe UI' font-size='8.5' font-weight='bold' fill='#9c1450' text-anchor='start' letter-spacing='1.2'>Problemă</text><text x='518' y='1133' font-family='Segoe UI' font-size='8.5' font-weight='bold' fill='#9c1450' text-anchor='start' letter-spacing='1.2'>Semne principale</text><text x='918' y='1133' font-family='Segoe UI' font-size='8.5' font-weight='bold' fill='#9c1450' text-anchor='start' letter-spacing='1.2'>Se transmite?</text><text x='118' y='1164' font-family='Segoe UI' font-size='10.5' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Onicomicoză</text><text x='518' y='1164' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Îngălbenire, îngroșare, sfărâmicioasă</text><text x='918' y='1164' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Da, prin unelte</text><line x1='112' y1='1144' x2='1328' y2='1144' stroke='#f9e8ef'/><rect x='96' y='1164' width='1248' height='20' fill='#fffafc'/><text x='118' y='1184' font-family='Segoe UI' font-size='10.5' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Psoriazis</text><text x='518' y='1184' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Gropițe, pete galbene, desprindere</text><text x='918' y='1184' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Nu</text><line x1='112' y1='1164' x2='1328' y2='1164' stroke='#f9e8ef'/>
+<rect x="0" y="1200" width="1440" height="150" fill="#34101f"/>
+<rect x="96" y="1236" width="34" height="34" rx="9" fill="url(#roseGrad)"/>
+<path d="M113 1243c4.6 4.8 8.6 9.9 8.6 14.8 0 5-3.8 8.5-8.6 8.5s-8.6-3.5-8.6-8.5c0-4.9 4-10 8.6-14.8Z" fill="#fff"/>
+<path d="M124 1240l.9 2.5 2.5.9-2.5.9-.9 2.5-.9-2.5-2.5-.9 2.5-.9Z" fill="#fff"/>
+<text x='96' y='1300' font-family='Segoe UI' font-size='10' font-weight='normal' fill='#bb8fa3' text-anchor='start' letter-spacing='0'>© 2026 Unghii Frumoase și Sănătoase</text>
+<text x='96' y='1322' font-family='Segoe UI' font-size='10' font-weight='normal' fill='#bb8fa3' text-anchor='start' letter-spacing='0'>Site realizat în scop educativ · Proiect școlar</text>
+<text x='560' y='1246' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#f7a8c4' text-anchor='start' letter-spacing='1.8'>CAPITOLE</text>
+<text x='560' y='1270' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>01  Îngrijire</text>
+<text x='560' y='1290' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>02  Manichiură</text>
+<text x='560' y='1310' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>03  Boli</text>
+<text x='720' y='1246' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#f7a8c4' text-anchor='start' letter-spacing='1.8'>RESURSE</text>
+<text x='720' y='1270' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>04  Tratamente</text>
+<text x='720' y='1290' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>05  Prevenție</text>
+<text x='720' y='1310' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Galerie foto</text>
+<text x='1100' y='1246' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#f7a8c4' text-anchor='start' letter-spacing='1.8'>SFAT RAPID</text>
+<text x='1100' y='1270' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Hidratează cuticulele zilnic.</text>
+<text x='1100' y='1290' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Poartă mănuși la curățenie.</text>
+<text x='1100' y='1310' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Lasă unghia să se odihnească.</text>
+</svg>

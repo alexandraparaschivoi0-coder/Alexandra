@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1350" viewBox="0 0 1440 1350">
+<defs>
+<linearGradient id="roseGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9c1450"/><stop offset="1" stop-color="#e94f8a"/></linearGradient>
+<linearGradient id="blushGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4f8"/><stop offset="1" stop-color="#fdf3f7"/></linearGradient>
+<linearGradient id="photoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7c9dc"/><stop offset="0.55" stop-color="#f3b6cf"/><stop offset="1" stop-color="#e9a0be"/></linearGradient>
+</defs>
+<rect width="1440" height="1350" fill="#fff9f6"/>
+<rect width="1440" height="6" fill="url(#roseGrad)"/>
+<line x1="0" y1="104" x2="1440" y2="104" stroke="#f1d8e2"/>
+<text x='96' y='34' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='3'>05</text>
+<text x='96' y='50' font-family='Segoe UI' font-size='9' font-weight='normal' fill='#a08b95' text-anchor='start' letter-spacing='2.2'>PAGINA 05 · PREVENȚIE</text>
+<rect x="96" y="56" width="44" height="44" rx="12" fill="url(#roseGrad)"/>
+<path d="M118 64c6 6.2 11 12.6 11 18.8 0 6.4-4.9 10.8-11 10.8s-11-4.4-11-10.8c0-6.2 5-12.6 11-18.8Z" fill="#fff"/>
+<path d="M110 84c2 2.9 4 4.2 6.2 4.2s4.2-1.3 6.2-4.2" fill="none" stroke="#c2185b" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+<path d="M131 58l1.1 3.2 3.2 1.1-3.2 1.1-1.1 3.2-1.1-3.2-3.2-1.1 3.2-1.1Z" fill="#fff"/>
+<text x='152' y='82' font-family='Georgia' font-size='26' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Unghii</text>
+<text x='153' y='98' font-family='Segoe UI' font-size='8' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.1'>FRUMOASE &amp; SĂNĂTOASE</text>
+<text x='826' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Îngrijire</text>
+<text x='942' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Manichiură</text>
+<text x='1058' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Boli</text>
+<text x='1174' y='84' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='middle' letter-spacing='0'>Tratamente</text>
+<rect x='1236' y='62' width='108' height='34' rx='17' fill='#c2185b'/><text x='1290' y='84' font-family='Segoe UI' font-size='12.5' font-weight='bold' fill='#fff' text-anchor='middle' letter-spacing='0'>Prevenție</text>
+<rect x="0" y="105" width="1440" height="240" fill="url(#blushGrad)"/>
+<circle cx="1330" cy="150" r="120" fill="none" stroke="#e9a9c4" stroke-dasharray="4 6"/>
+<text x='96' y='152' font-family='Segoe UI' font-size='10' font-weight='normal' fill='#a08b95' text-anchor='start' letter-spacing='1.6'>ACASĂ   /   CAPITOLUL 05</text>
+<text x='96' y='190' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.6'>CAPITOLUL 05</text>
+<text x='96' y='246' font-family='Georgia' font-size='40' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Obiceiuri sănătoase, unghii frumoase</text>
+<text x='96' y='288' font-family='Segoe UI' font-size='14' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Prevenția nu înseamnă produse scumpe, ci mâini curate, unelte igienice</text>
+<text x='96' y='310' font-family='Segoe UI' font-size='14' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>și hidratare constantă.</text>
+<text x='96' y='396' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.2'>REGULI DE AUR</text>
+<text x='96' y='430' font-family='Georgia' font-size='24' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Șapte lucruri pe care să le faci constant</text>
+<rect x="96" y="462" width="600" height="52" rx="12" fill="#fff" stroke="#f1d8e2"/>
+<text x='120' y='494' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>1.  Ține unghiile uscate și curate.</text>
+<rect x="96" y="526" width="600" height="52" rx="12" fill="#fff" stroke="#f1d8e2"/>
+<text x='120' y='558' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>2.  Nu împărți uneltele de manichiură.</text>
+<rect x="96" y="590" width="600" height="52" rx="12" fill="#fff" stroke="#f1d8e2"/>
+<text x='120' y='622' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>3.  Poartă încălțăminte aerisită și șosete din bumbac.</text>
+<rect x="96" y="654" width="600" height="52" rx="12" fill="#fff" stroke="#f1d8e2"/>
+<text x='120' y='686' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>4.  Evită manichiura prea agresivă.</text>
+<rect x="744" y="462" width="600" height="52" rx="12" fill="#fff" stroke="#f1d8e2"/>
+<text x='768' y='494' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>5.  Folosește mănuși la spălat vase.</text>
+<rect x="744" y="526" width="600" height="52" rx="12" fill="#fff" stroke="#f1d8e2"/>
+<text x='768' y='558' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>6.  Lasă unghia să se odihnească între manichiuri.</text>
+<rect x="744" y="590" width="600" height="52" rx="12" fill="#fff" stroke="#f1d8e2"/>
+<text x='768' y='622' font-family='Segoe UI' font-size='12.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>7.  Hidratează cuticulele zilnic.</text>
+<rect x="744" y="654" width="600" height="52" rx="12" fill="#edf7f0"/>
+<text x='768' y='686' font-family='Segoe UI' font-size='12' font-weight='normal' fill='#3f7d58' text-anchor='start' letter-spacing='0'>✓  Uleiul de cuticule și mănușile rezolvă cele mai dese cauze.</text>
+<text x='96' y='770' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.2'>PLAN PRACTIC</text>
+<text x='96' y='804' font-family='Georgia' font-size='24' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Rutina de îngrijire, pe intervale</text>
+<rect x='96' y='826' width='1248' height='178' rx='16' fill='#fff' stroke='#f1d8e2'/><text x='118' y='850' font-family='Segoe UI' font-size='9.5' font-weight='bold' fill='#a08b95' text-anchor='start' letter-spacing='1.8'>TABEL · RUTINA ZILNICĂ, SĂPTĂMÂNALĂ ȘI LUNARĂ</text><rect x='96' y='860' width='1248' height='32' fill='#fdeaf2'/><text x='118' y='881' font-family='Segoe UI' font-size='8.5' font-weight='bold' fill='#9c1450' text-anchor='start' letter-spacing='1.2'>Când</text><text x='518' y='881' font-family='Segoe UI' font-size='8.5' font-weight='bold' fill='#9c1450' text-anchor='start' letter-spacing='1.2'>Ce faci</text><text x='918' y='881' font-family='Segoe UI' font-size='8.5' font-weight='bold' fill='#9c1450' text-anchor='start' letter-spacing='1.2'>De ce contează</text><text x='118' y='912' font-family='Segoe UI' font-size='10.5' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Zilnic</text><text x='518' y='912' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Hidratează cuticulele, mănuși la vase</text><text x='918' y='912' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Previne uscarea</text><line x1='112' y1='892' x2='1328' y2='892' stroke='#f9e8ef'/><rect x='96' y='922' width='1248' height='30' fill='#fffafc'/><text x='118' y='942' font-family='Segoe UI' font-size='10.5' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Săptămânal</text><text x='518' y='942' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Pilește, curăță uneltele, îndepărtează oja</text><text x='918' y='942' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Menține forma și igiena</text><line x1='112' y1='922' x2='1328' y2='922' stroke='#f9e8ef'/><text x='118' y='972' font-family='Segoe UI' font-size='10.5' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>La 2–3 săptămâni</text><text x='518' y='972' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Manichiură completă, cu pauză între aplicări</text><text x='918' y='972' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Lasă unghia să se refacă</text><line x1='112' y1='952' x2='1328' y2='952' stroke='#f9e8ef'/><rect x='96' y='982' width='1248' height='30' fill='#fffafc'/><text x='118' y='1002' font-family='Segoe UI' font-size='10.5' font-weight='bold' fill='#34101f' text-anchor='start' letter-spacing='0'>Lunar</text><text x='518' y='1002' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Verifică unghiile și încălțămintea</text><text x='918' y='1002' font-family='Segoe UI' font-size='10.5' font-weight='normal' fill='#7b6870' text-anchor='start' letter-spacing='0'>Observă schimbările la timp</text><line x1='112' y1='982' x2='1328' y2='982' stroke='#f9e8ef'/>
+<text x='96' y='1020' font-family='Segoe UI' font-size='10' font-weight='bold' fill='#c2185b' text-anchor='start' letter-spacing='2.2'>CE SĂ FACI ȘI CE SĂ EVIȚI</text>
+<rect x="96" y="1046" width="608" height="130" rx="16" fill="#edf7f0" stroke="#d6ead9"/>
+<text x='120' y='1078' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#3f7d58' text-anchor='start' letter-spacing='1.8'>RECOMANDAT</text>
+<text x='120' y='1104' font-family='Segoe UI' font-size='11.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>· Pilește într-o singură direcție</text>
+<text x='120' y='1124' font-family='Segoe UI' font-size='11.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>· Aplică baza înainte de oja</text>
+<text x='120' y='1144' font-family='Segoe UI' font-size='11.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>· Curăță uneltele după fiecare folosire</text>
+<rect x="736" y="1046" width="608" height="130" rx="16" fill="#fff1f1" stroke="#f3d4d4"/>
+<text x='760' y='1078' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#b04a4a' text-anchor='start' letter-spacing='1.8'>DE EVITAT</text>
+<text x='760' y='1104' font-family='Segoe UI' font-size='11.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>· Să muști unghiile sau să smulgi oja</text>
+<text x='760' y='1124' font-family='Segoe UI' font-size='11.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>· Să tai cuticula până la sângerare</text>
+<text x='760' y='1144' font-family='Segoe UI' font-size='11.5' font-weight='normal' fill='#33262c' text-anchor='start' letter-spacing='0'>· Să ignori durerea sau puroiul</text>
+<rect x="0" y="1200" width="1440" height="150" fill="#34101f"/>
+<rect x="96" y="1236" width="34" height="34" rx="9" fill="url(#roseGrad)"/>
+<path d="M113 1243c4.6 4.8 8.6 9.9 8.6 14.8 0 5-3.8 8.5-8.6 8.5s-8.6-3.5-8.6-8.5c0-4.9 4-10 8.6-14.8Z" fill="#fff"/>
+<path d="M124 1240l.9 2.5 2.5.9-2.5.9-.9 2.5-.9-2.5-2.5-.9 2.5-.9Z" fill="#fff"/>
+<text x='96' y='1300' font-family='Segoe UI' font-size='10' font-weight='normal' fill='#bb8fa3' text-anchor='start' letter-spacing='0'>© 2026 Unghii Frumoase și Sănătoase</text>
+<text x='96' y='1322' font-family='Segoe UI' font-size='10' font-weight='normal' fill='#bb8fa3' text-anchor='start' letter-spacing='0'>Site realizat în scop educativ · Proiect școlar</text>
+<text x='560' y='1246' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#f7a8c4' text-anchor='start' letter-spacing='1.8'>CAPITOLE</text>
+<text x='560' y='1270' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>01  Îngrijire</text>
+<text x='560' y='1290' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>02  Manichiură</text>
+<text x='560' y='1310' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>03  Boli</text>
+<text x='720' y='1246' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#f7a8c4' text-anchor='start' letter-spacing='1.8'>RESURSE</text>
+<text x='720' y='1270' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>04  Tratamente</text>
+<text x='720' y='1290' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>05  Prevenție</text>
+<text x='720' y='1310' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Galerie foto</text>
+<text x='1100' y='1246' font-family='Segoe UI' font-size='9' font-weight='bold' fill='#f7a8c4' text-anchor='start' letter-spacing='1.8'>SFAT RAPID</text>
+<text x='1100' y='1270' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Hidratează cuticulele zilnic.</text>
+<text x='1100' y='1290' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Poartă mănuși la curățenie.</text>
+<text x='1100' y='1310' font-family='Segoe UI' font-size='11' font-weight='normal' fill='#e9c9d8' text-anchor='start' letter-spacing='0'>Lasă unghia să se odihnească.</text>
+</svg>
